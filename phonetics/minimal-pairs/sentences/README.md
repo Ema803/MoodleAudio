@@ -58,3 +58,10 @@ Each row groups recordings for one prompt. Each recording has a permanent filena
 | --- | --- |
 | That was a good beat. | [That was a good beat-f.mp3](./clip-eba07996a4ed.mp3) · [That was a good beat-f2.mp3](./clip-29c847c230db.mp3) · [That was a good beat-m.mp3](./clip-d77cd5925521.mp3) |
 | That was a good bit. | [That was a good bit-f.mp3](./clip-9f7750e897c1.mp3) · [That was a good bit-m.mp3](./clip-23dd8d8fcc12.mp3) |
+
+## cook / kook
+
+| Prompt | Recording |
+| --- | --- |
+| Oh, I know that guy! He's a cook. | [Gwendolyn Hart](./clip-4e5a36fb7715.mp3) |
+| Oh, I know that guy! He's a kook. | [Gwendolyn Hart](./clip-63211e37e2cc.mp3) |
