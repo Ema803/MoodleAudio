@@ -65,3 +65,28 @@ Each row groups recordings for one prompt. Each recording has a permanent filena
 | --- | --- |
 | Oh, I know that guy! He's a cook. | [Gwendolyn Hart](./clip-4e5a36fb7715.mp3) |
 | Oh, I know that guy! He's a kook. | [Gwendolyn Hart](./clip-63211e37e2cc.mp3) |
+
+## Same or different? — additional voices
+
+| Sentence | Speaker |
+| --- | --- |
+| We pull data from three schools. | [Eric](./clip-572971d07acd.mp3) |
+| We pool data from three schools. | [Megan](./clip-5a4b3d3a2782.mp3) |
+| I thought you said “full”. | [Kate](./clip-fc1c1dd6ef47.mp3) |
+| I thought you said “fool”. | [Eric](./clip-fc54a49dc7a4.mp3) |
+| I thought you said “fool”. | [Gwendolyn](./clip-41b489f6bade.mp3) |
+| I can feel it. | [Eric](./clip-f5981b5cc4cc.mp3) |
+| I can fill it. | [Kate](./clip-48e9e35c8235.mp3) |
+| Oh, I know that guy! He's a cook. | [Eric](./clip-bf2f359174e1.mp3) |
+| I really like that cup. | [Alden](./clip-50dbf18a1e58.mp3) |
+| Would you like to leave here? | [Alden](./clip-cca6b0d13178.mp3) |
+| Can you tell me more about that unusual sheep? | [Eric](./clip-cf239cd2bce2.mp3) |
+| What do you think of that grin? | [Alden](./clip-4cd0794b5a44.mp3) |
+| Want to feel it? | [Kate](./clip-21748abbad07.mp3) |
+| What do you think of that green? | [Megan](./clip-06b1fbeae075.mp3) |
+| Would you like to live here? | [Gwendolyn](./clip-bf6dab2ef794.mp3) |
+| Want to fill it? | [Alden](./clip-15865464dc73.mp3) |
+| Can you tell me more about that unusual sheep? | [Kate](./clip-ec256231225d.mp3) |
+| Can you tell me more about that unusual ship? | [Gwendolyn](./clip-f9778c465edf.mp3) |
+| Want to feel it? | [Eric](./clip-766ca1a12544.mp3) |
+| We pool data from three schools. | [Gwendolyn](./clip-7a8a3a50c54e.mp3) |
